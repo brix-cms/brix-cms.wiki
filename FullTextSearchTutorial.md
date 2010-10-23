@@ -1,6 +1,4 @@
-```
-THIS PAGE IS A WORK IN PROGRESS. THE TUTORIAL IS NOT YET COMPLETE.
-```
+
 
 # Introduction
 This tutorial covers making use of Jackrabbit to enable full text search across many supported content types.
@@ -14,7 +12,6 @@ We look at the following topics:
 ## Jackrabbit in brix-demo
 Brix is configured out of the box to index and search content using Apache Jackrabbit. The brix-demo project which ships with Brix demonstrates this. As the project follows Maven 2 standards, the file used to configure the repository 'repository.xml' can be found in 'src/main/resources/brix/demo'.
 [[/images/RepositoryConfig.jpg]]
-
 
 Covering the repository configuration encapsulated in this file is outside of the scope of this tutorial, there is nothing non standard about this instance of 'repository.xml'. If you would like to learn more about it you can visit Apache Jackrabbit.
 
