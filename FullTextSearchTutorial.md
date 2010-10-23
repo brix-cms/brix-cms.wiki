@@ -1,6 +1,4 @@
-
-
-# Introduction
+## Introduction
 This tutorial covers making use of Jackrabbit to enable full text search across many supported content types.
 
 We look at the following topics:
@@ -9,7 +7,7 @@ We look at the following topics:
 - browsing the Jackrabbit repository
 - some simple search examples
 
-## Jackrabbit in brix-demo
+### Jackrabbit in brix-demo
 Brix is configured out of the box to index and search content using Apache Jackrabbit. The brix-demo project which ships with Brix demonstrates this. As the project follows Maven 2 standards, the file used to configure the repository 'repository.xml' can be found in 'src/main/resources/brix/demo'.
 [[/images/RepositoryConfig.jpg]]
 
@@ -51,7 +49,7 @@ As documents are placed in the repository, or updated, they are indexed and re-i
 
 Once artifacts have been indexed, we can either browse them, or search for them.
 
-## Browsing the Jackrabbit Repository
+### Browsing the Jackrabbit Repository
 Browsing the repository tree could be considered a simple form of searching. For example if you need to list all documents located at a given path. To provide an example of browsing the repository, we are going to update the site structure of the brix-demo webapp.
 
 Create a folder called 'documents' in the admin panel at the same level as the 'images' folder. Under this new folder lets imagine that your web application needs to store a series of documents under different categories. Create two new folders, one called 'heroes' and one called 'villains'. The result should look as below.
