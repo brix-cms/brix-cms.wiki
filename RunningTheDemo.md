@@ -1,8 +1,8 @@
-#Notes
+# Notes
 Brix uses Apache Maven 2 as the build tool. Maven 2 should be installed and properly configured for any source-related commands below.
 If for any reason unit tests are failing during the Maven build they can be skipped by appending -Dmaven.test.skip=true to the mvn command line
 
-#Running Brix
+# Running Brix
 
 There are three main ways to run Brix:
 - Running the Maven Embedded Jetty Server. This is the simplest option.
