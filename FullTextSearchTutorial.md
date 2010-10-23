@@ -1,4 +1,6 @@
-```THIS PAGE IS A WORK IN PROGRESS. THE TUTORIAL IS NOT YET COMPLETE.```
+```
+THIS PAGE IS A WORK IN PROGRESS. THE TUTORIAL IS NOT YET COMPLETE.
+```
 
 # Introduction
 This tutorial covers making use of Jackrabbit to enable full text search across many supported content types.
