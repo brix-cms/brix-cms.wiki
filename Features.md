@@ -1,0 +1,18 @@
+- Uses JCR for storage
+ - Currently works with Apache Jackrabbit
+- Built on top of Apache Wicket web framework
+ - Easy to embed into existing Wicket Web Applicatons
+ - Easy to embed Wicket stateful components into CMS through the use of Tiles
+- Extensible through a simple plugin system
+- User-friendly Admin Console
+- Powerful templating system
+- Flexible security framework
+- Snapshots plugin provides site-wide versioning
+ - Take and manage site snapshots
+ - Import and export site into an xml file
+- Menu plugin for building hierarchical site navigation
+- Publishing plugin provides for basic workflow support
+ - Allows for site-wide version transitioning from development to integration to production environments
+- WYSIWYG content editing
+- WebDAV access to content
+ - WebDAV rules that allow resources uploaded through WebDAV to be automatically converted into Brix artifacts such as pages or templates.
