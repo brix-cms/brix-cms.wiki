@@ -223,4 +223,4 @@ public class GuestBookPanel extends Panel
         <td><span wicket:id="message"></span></td>
 </tr>
 </table>
-```
+```# 
