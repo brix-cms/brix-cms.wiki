@@ -33,7 +33,7 @@ Getting Started
 
 - [[Screenshots]]
 - How to [run the demo](RunningTheDemo)
-- How to [create a custom tile](TutorialGuestBookTile)
+- How to [create a custom tile](GuestBookTileTutorial)
 - [[Architecture]]
 - [[Templating]]
 - [Site Map](SiteMap)
