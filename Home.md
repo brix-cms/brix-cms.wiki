@@ -1,4 +1,4 @@
-![Brix Logo](images/brix-logo.jpg)
+![Brix Logo](wiki/images/brix-logo.jpg)
 
 Based on Wicket and JCR, it is the best Wicket-based CMS framework available today. BRIX is simple yet powerful and extensible, allowing designers the highest degree of freedom in developing a rich user experience.   
 
