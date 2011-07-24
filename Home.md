@@ -31,8 +31,12 @@ At its deepest abstraction, BRIX is not a standalone CMS, but rather a CMS frame
 Getting Started
 ---------------
 
+- [[Screenshots]]
 - How to [run the demo](RunningTheDemo)
 - How to [create a custom tile](TutorialGuestBookTile)
+- [[Architecture]]
+- [[Templating]]
+- [Site Map](SiteMap)
 
 Community
 ---------
