@@ -15,7 +15,7 @@ Checkout and build the code
 git clone git://github.com/brix-cms/brix-cms.git brix
 cd brix
 git checkout master
-mvn clean package
+mvn clean install
 Run the Maven Embedded Jetty Container
 cd brix-demo
 mvn jetty:run
