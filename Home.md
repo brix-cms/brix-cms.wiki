@@ -32,8 +32,8 @@ Getting Started
 ---------------
 
 - [[Screenshots]]
-- How to [run the demo](RunningTheDemo)
-- How to [create a custom tile](GuestBookTileTutorial)
+- How to [run the demo](wiki/RunningTheDemo)
+- How to [create a custom tile](wiki/GuestBookTileTutorial)
 - [[Architecture]]
 - [[Templating]]
 - [Site Map](SiteMap)
