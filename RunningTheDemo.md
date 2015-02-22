@@ -20,7 +20,7 @@ Run the Maven Embedded Jetty Container
 cd brix-demo
 mvn jetty:run
 ```
-The url will be `http://localhost:8080/brixdemo`
+The url will be `http://localhost:8080/index.html`
 
 ### Inside Eclipse
 
